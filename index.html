@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NÓMADA | Tienda de Mochilas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <h1>NÓMADA</h1>
+      <p>Tienda Online de Mochilas</p>
+    </div>
+    <nav class="navbar">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+<section id="inicio" class="hero">
+  <div class="hero-content">
+    <h2>Explora con estilo</h2>
+    <a href="#productos" class="btn">Ver Mochilas</a>
+  </div>
+</section>
+
+<style>
+.hero {
+  background: url("img/banner-mochilas.jpg") no-repeat center center/cover;
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6); /* sombra suave */
+}
+
+.hero-content a.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.hero-content a.btn:hover {
+  opacity: 0.9;
+}
+</style>
+
+  <!-- PRODUCTOS -->
+<section id="productos" class="container productos">
+  <div class="section-header">
+    <h2>Mochilas Destacadas</h2>
+    <p>Seleccionamos las mejores mochilas para ti</p>
+  </div>
+
+  <div class="product-grid">
+    <!-- Card 1 -->
+    <article class="product-card">
+      <figure class="product-media">
+        <img src="img/mochila1.jpg" alt="Mochila urbana negra">
+      </figure>
+      <div class="product-body">
+        <h3 class="product-title">Mochila Urbana Negra</h3>
+        <p class="product-desc">Diseño minimalista con compartimento para laptop.</p>
+        <div class="product-footer">
+          <span class="price">S/ 139.00</span>
+          <button class="btn btn-outline">Agregar</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="product-card">
+      <figure class="product-media">
+        <img src="img/mochila2.jpg" alt="Mochila de viaje gris">
+      </figure>
+      <div class="product-body">
+        <h3 class="product-title">Mochila de Viaje Gris</h3>
+        <p class="product-desc">Resistente al agua, ideal para viajes largos.</p>
+        <div class="product-footer">
+          <span class="price">S/ 259.00</span>
+          <button class="btn btn-outline">Agregar</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="product-card">
+      <figure class="product-media">
+        <img src="img/mochila3.jpg" alt="Mochila escolar azul">
+      </figure>
+      <div class="product-body">
+        <h3 class="product-title">Mochila Escolar Azul</h3>
+        <p class="product-desc">Cómoda, ligera y con bolsillos múltiples.</p>
+        <div class="product-footer">
+          <span class="price">S/ 99.00</span>
+          <button class="btn btn-outline">Agregar</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 4 -->
+    <article class="product-card">
+      <figure class="product-media">
+        <img src="img/mochila4.jpg" alt="Mochila casual beige">
+      </figure>
+      <div class="product-body">
+        <h3 class="product-title">Mochila Casual Beige</h3>
+        <p class="product-desc">Perfecta para uso diario y look juvenil.</p>
+        <div class="product-footer">
+          <span class="price">S/ 129.00</span>
+          <button class="btn btn-outline">Agregar</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 5 -->
+    <article class="product-card">
+      <figure class="product-media">
+        <img src="img/mochila5.jpg" alt="Mochila outdoor roja">
+      </figure>
+      <div class="product-body">
+        <h3 class="product-title">Mochila Outdoor Roja</h3>
+        <p class="product-desc">Ideal para trekking y actividades extremas.</p>
+        <div class="product-footer">
+          <span class="price">S/ 299.00</span>
+          <button class="btn btn-outline">Agregar</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 6 -->
+    <article class="product-card">
+      <figure class="product-media">
+        <img src="img/mochila6.jpg" alt="Mochila moderna blanca">
+      </figure>
+      <div class="product-body">
+        <h3 class="product-title">Mochila Moderna Blanca</h3>
+        <p class="product-desc">Estilo urbano con correas acolchadas.</p>
+        <div class="product-footer">
+          <span class="price">S/ 179.00</span>
+          <button class="btn btn-outline">Agregar</button>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <form>
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo" required>
+      <textarea placeholder="Tu mensaje"></textarea>
+      <button class="btn">Enviar</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2025 NÓMADA | Tienda Online de Mochilas</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
